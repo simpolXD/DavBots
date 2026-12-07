@@ -1,5 +1,7 @@
 # DavBots
 
+<img src="assets/dav-davbots-icon.webp" width="96" height="96" alt="DavBots icon">
+
 Create and manage simulated players on Minecraft Paper. Normal, Neutral and Hostile bots have different behavior; you can configure movement, combat, equipment and restoration from an in-game menu or console.
 
 ## Pick the exact build
