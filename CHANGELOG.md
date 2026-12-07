@@ -1,5 +1,14 @@
 # DavBots changelog
 
+## 2.2.0 — Paper 26.2 build 134 / Citizens
+
+- Added class potion effects in `classes.yml` and per-bot overrides in `bots.yml`.
+- Supports levels 1–100, finite durations through months, and infinite effects.
+- Timers retain their deadlines across unchanged YAML reloads, despawns, and restarts.
+- An explicit per-bot `off` masks the corresponding class effect.
+- No default-effect changes, profile migration, or changes to the Paper 26.3 native release.
+
+
 ## 2.1.5
 
 **Native build for Paper 26.3 build 261, Java 25.** Install only the matching JAR. For Paper 26.2 build 134, the prior native build remains available in [v2.1.2](https://github.com/simpolXD/DavBots/releases/tag/v2.1.2). This release is not the Citizens build used on AbyssalDominion.

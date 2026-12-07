@@ -10,14 +10,15 @@ DavBots uses Paper's server internals. Install one matching artifact only; match
 
 | DavBots | Paper | Java | Backend |
 | --- | --- | --- | --- |
+| [2.2.0](https://github.com/simpolXD/DavBots/releases/tag/v2.2.0) | **26.2 build 134** | **25** | Citizens on plugin-heavy servers (tested) |
 | [2.1.5](https://github.com/simpolXD/DavBots/releases/tag/v2.1.5) | **26.3 build 261** | **25** | Native |
 | [2.1.2](https://github.com/simpolXD/DavBots/releases/tag/v2.1.2) | **26.2 build 134** | **25** | Native |
 
-Find the matching artifact in [Releases](https://github.com/simpolXD/DavBots/releases). Check the supplied SHA-256 for the file you download. Native bots use synthetic connections; compatibility with connection-inspecting plugins is not guaranteed. The Citizens backend is experimental and not part of this stable release.
+Find the matching artifact in [Releases](https://github.com/simpolXD/DavBots/releases). Check the supplied SHA-256 for the file you download. Native bots use synthetic connections; compatibility with connection-inspecting plugins is not guaranteed. The 2.2.0 release is for the Paper 26.2 build 134 Citizens deployment. Do not replace the 26.3 native JAR with it.
 
 ## Install
 
-1. Stop Paper. If upgrading, back up the entire `plugins/DavBots/` directory and current JAR.
+1. Stop Paper. For the 2.2.0 Citizens build, install compatible Citizens and set `backend: citizens` in `plugins/DavBots/config.yml` before starting. If upgrading, back up the entire `plugins/DavBots/` directory and current JAR.
 2. Install the matching JAR in `plugins/`, leaving just one DavBots JAR there. Start Paper and confirm DavBots reports **Ready** without warnings or errors.
 3. As an operator, stand on a clear, loaded location and use `/davbots spawn PracticeBot normal`. From console, also specify the world and safe coordinates: `davbots spawn PracticeBot normal world X Y Z`.
 4. Open `/davbots` to change behavior, equipment or game mode. In 2.1.5, a dead bot stays offline until you choose **Bot Actions → Respawn Bot**; its cause of death is shown in the menu. In the equipment menu, put an item in the slot above its matching marker. To end a session and switch off its automatic restoration, run `/davbots stop PracticeBot`.
@@ -32,6 +33,8 @@ Find the matching artifact in [Releases](https://github.com/simpolXD/DavBots/rel
 | `/davbots reload` | Validate and apply supported configuration changes. |
 
 Operators have the default administration permissions. For delegated access, use `davbots.admin` plus the action node (such as `davbots.spawn`); Hostile spawning also requires `davbots.spawn.hostile`. The separate `davbots.owner` tier is scoped to bot profiles assigned to the player UUID.
+
+To configure timed or permanent potion effects, see [Potion effects setup](EFFECTS.md).
 
 Edit `config.yml`, `classes.yml`, `dialogue.yml` and `bots.yml` under `plugins/DavBots/` for server defaults, class profiles, dialogue and per-bot overrides. Back up the data directory before configuration or build changes. To roll back, stop Paper, restore the old matching JAR and backed-up data, then restart and verify your profiles.
 
