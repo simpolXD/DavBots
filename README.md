@@ -10,8 +10,8 @@ DavBots uses Paper's server internals. Install one matching artifact only; match
 
 | DavBots | Paper | Java | Backend |
 | --- | --- | --- | --- |
-| 2.1.2 | **26.2 build 134** | **25** | Native |
-| 2.1.2 | **26.3 build 261** | **25** | Native |
+| [2.1.5](https://github.com/simpolXD/DavBots/releases/tag/v2.1.5) | **26.3 build 261** | **25** | Native |
+| [2.1.2](https://github.com/simpolXD/DavBots/releases/tag/v2.1.2) | **26.2 build 134** | **25** | Native |
 
 Find the matching artifact in [Releases](https://github.com/simpolXD/DavBots/releases). Check the supplied SHA-256 for the file you download. Native bots use synthetic connections; compatibility with connection-inspecting plugins is not guaranteed. The Citizens backend is experimental and not part of this stable release.
 
@@ -20,7 +20,7 @@ Find the matching artifact in [Releases](https://github.com/simpolXD/DavBots/rel
 1. Stop Paper. If upgrading, back up the entire `plugins/DavBots/` directory and current JAR.
 2. Install the matching JAR in `plugins/`, leaving just one DavBots JAR there. Start Paper and confirm DavBots reports **Ready** without warnings or errors.
 3. As an operator, stand on a clear, loaded location and use `/davbots spawn PracticeBot normal`. From console, also specify the world and safe coordinates: `davbots spawn PracticeBot normal world X Y Z`.
-4. Open `/davbots` to change behavior, equipment or game mode. In the equipment menu, put an item in the slot above its matching marker. To end a session and switch off its automatic restoration, run `/davbots stop PracticeBot`.
+4. Open `/davbots` to change behavior, equipment or game mode. In 2.1.5, a dead bot stays offline until you choose **Bot Actions → Respawn Bot**; its cause of death is shown in the menu. In the equipment menu, put an item in the slot above its matching marker. To end a session and switch off its automatic restoration, run `/davbots stop PracticeBot`.
 
 | Command | What it does |
 | --- | --- |
