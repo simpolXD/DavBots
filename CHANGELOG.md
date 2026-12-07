@@ -1,0 +1,14 @@
+# DavBots changelog
+
+## 2.1.2
+
+- Stop retrying unexpected simulated-player disconnects, and persist the offline state through shutdown so a failed connection cannot re-arm its restore loop.
+- Existing profiles and runtime plugin ID are unchanged. Manually spawn a stopped bot once the underlying plugin conflict is addressed.
+- Separate native JARs for Paper 26.2 build 134 and Paper 26.3 build 261; Java 25 is required.
+
+- Both exact JARs passed a bounded eight-bot spawn, save, and restart persistence test. Native compatibility with connection-inspecting plugins is not guaranteed.
+
+## 2.1.1
+
+- Adapt native damage and knockback handling to Paper 26.2 build 134.
+- Persist manual despawns when a shutdown follows immediately.
